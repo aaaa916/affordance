@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pth
+*.t7
+*.log
+save_models/
+save_preds/
+viz_train/
+viz_test/
+checkpoint/*.pth
+segment-anything/
